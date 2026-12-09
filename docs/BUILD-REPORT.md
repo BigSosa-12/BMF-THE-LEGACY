@@ -2,9 +2,11 @@
 
 **Date:** December 9, 2026 (America/Detroit)
 **Repository:** BigSosa-12/BMF-THE-LEGACY (public)
-**Audited history:** bd21d8a through 29af9a5
+**Audited history:** all reachable commits through c2519b8
 **Cloudflare project:** bmf-the-legacy
-**Status:** Audited public proposal site; public deployment and live browser verification in progress.
+**Production URL:** https://bmf-the-legacy.pages.dev/
+**Latest source commit:** c2519b8
+**Status:** Public static proposal site deployed; visual desktop check passed after repairing a stray markup artifact.
 
 ## Delivered site
 
@@ -20,16 +22,16 @@
 ## Public launch and indexing
 
 - GitHub visibility was confirmed as PUBLIC.
-- The Cloudflare Pages project bmf-the-legacy exists. No private deployment or Cloudflare Access requirement is in effect.
+- The production URL https://bmf-the-legacy.pages.dev/ is publicly reachable without Cloudflare Access. The unique per-deployment URL remains behind the previously configured Cloudflare Access policy; the production URL is the public handoff.
 - Search indexing is disabled with a noindex,nofollow meta tag and an X-Robots-Tag response header.
-- Deployment status and final public URL will be recorded after live verification.
+- Wrangler deployed the corrected production build; the new deployment URL is https://6397b29a.bmf-the-legacy.pages.dev/ (this unique alias is Access-gated).
 
 ## Security and content audit
 
 - Added scripts/audit-public-release.mjs to inspect reachable Git history for private keys, common cloud/GitHub/payment credentials, credential assignments, email addresses, and phone numbers without printing matched values.
-- Ran the audit across the reachable repository history through commit 29af9a5. No credential or contact-data patterns were found.
+- Re-ran the audit across 45 reachable Git objects after the corrected deployment commit. No credential or contact-data patterns were found.
 - GitHub Secret Scanning is disabled for this repository; the repository history audit was run locally instead.
-- Reviewed tracked files and all four prior commits. No environment files, Wrangler state, private configuration, or external photo downloads are tracked.
+- Reviewed tracked files and reachable project history. No environment files, Wrangler state, private configuration, or external photo downloads are tracked.
 - The only raster asset is the clean portrait provided in the project materials. No external stock imagery or generated portrait is used.
 - The original historical image blob contained EXIF capture-date and comment fields, but no GPS, email, phone, or credential pattern. The current site asset has been losslessly stripped of EXIF/XMP/comment metadata; the compressed image data checksum was preserved. The older Git blob remains available in the public commit history.
 - The portrait was supplied and approved by the project owner. The image's copyright owner is not independently verified.
@@ -40,8 +42,9 @@
 - Existing static validation passed: 16 unique IDs, 26 links, five gateways, two local resources, no forms, responsive/reduced-motion rules, and security-header directives.
 - node --check public/app.js passed.
 - git diff --check passed.
-- Wrangler Pages local runtime returned HTTP 200 for the homepage and portrait. The homepage returned noindex, no-store, Content-Security-Policy, X-Frame-Options, Permissions-Policy, Referrer-Policy, and nosniff headers.
-- Live HTTP checks and mobile/desktop browser inspection are pending deployment.
+- Live production checks after deployment: homepage HTTP 200; X-Robots-Tag is `noindex, nofollow, noarchive`; meta noindex present; CSS, JavaScript and portrait each return HTTP 200; stray markup artifact absent.
+- Security response headers observed on production include no-store, Content-Security-Policy, X-Frame-Options DENY, Permissions-Policy, Referrer-Policy, and nosniff.
+- Visually inspected the live homepage in desktop browser, found a literal markup artifact, repaired it in c2519b8, redeployed, and confirmed it is gone. The project validator checks responsive/reduced-motion CSS rules, but an actual iPhone/mobile viewport was not available for visual device testing in this session.
 
 ## Remaining functionality
 
