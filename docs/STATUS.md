@@ -1,0 +1,2 @@
+# BMF THE LEGACY
+Private development foundation. Do not publish until access control and asset rights are confirmed. Original portrait, skyline, collection imagery, verified credentials, sourced biography, account system, booking and membership backend, legal policies and testing remain outstanding. No fake functionality or public release.
