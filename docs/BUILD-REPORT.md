@@ -52,3 +52,21 @@
 - Entrepreneur/business submissions, moderation queues, partnership inquiry tracking, booking/membership workflows, communications, founder dashboard, and audit-log UI remain unimplemented.
 - Full sourced biography, verified credentials, and historical image-rights review remain outstanding.
 - Before those workflows open, implement and test privacy/data-retention and deletion controls, rate limiting, validation, server-side authorization, and audit logging.
+
+## Visual restoration update — December 10, 2026
+
+- Updated the hero description to the requested operational platform statement and changed the two calls to action to “Discover Entrepreneurs” and “Join the Network.” The join action currently leads to the access-status disclosure because secure registration is not implemented.
+- Replaced the CSS-drawn SUV shapes with two equally sized uses of the owner-supplied, cropped black SUV photograph; the second is mirrored for a symmetrical composition. Both images are responsive and use the original photo as a visual reference.
+- The provided SUV photo cannot verify its model year or trim. The visual direction is identified as a 2027 Cadillac Escalade Platinum Sport based on Cadillac’s official 2027 lineup description; the website explicitly says the photo’s year and trim are unverified. Official source: https://www.cadillac.com/suvs/escalade.
+- Replaced all four CSS-drawn Legacy Collection objects with individual photorealistic concept render files. They are labeled as design concepts; no product availability or endorsement is implied.
+- Replaced the historical placeholder and prominent DOJ call-to-action with a concise editorial summary and expandable citations to DEA, AP and STARZ. The STARZ drama is explicitly distinguished from verified history. No archival portraits were added because usage rights for available historical photographs were not verified.
+- The user-approved original tuxedo JPG remains unchanged. A conservative 2x denoise/upscale test was compared against it; enlargement did not recover detail, so the derivative was not used.
+- Added responsive styling that removes the tall blank auto-care region and keeps both photographs fully visible at phone and desktop widths. Existing CSS illustration rules remain dormant in the stylesheet but are hidden; the visible auto-care vehicle markup uses only the supplied photographic asset.
+
+### Checks completed for this update
+
+- node scripts/validate.mjs: passed (16 unique IDs, 27 links, 8 local image assets, five gateways, no data-collecting forms).
+- node --check public/app.js: passed.
+- git diff --check: passed.
+- The static validator does not exercise browser layout, forms, D1, authentication, authorization or administrative workflows. Visual viewport inspection is required after the updated deployment.
+- This update does not implement the missing D1/API/authentication stack. Applications, booking intake, member sign-in and founder administration remain unavailable and are disclosed as such.
