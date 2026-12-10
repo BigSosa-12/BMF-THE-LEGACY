@@ -42,3 +42,5 @@
  .auto-visual{right:auto}
  .vehicle-credit{font-size:10px}
 }
+/* Keep the larger SUV pair inside its own desktop column. */
+.auto-visual{right:50%}
