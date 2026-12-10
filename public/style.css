@@ -26,3 +26,19 @@
  .collect-object>img{padding:29px 8px 8px}
 }
 @media(max-width:370px){.auto-content ul{grid-template-columns:1fr 1fr}.auto-visual{width:calc(100% + 36px);margin-left:-18px;margin-right:-18px}.collect-object{height:165px}}
+/* Licensed Detroit skyline and geographic Lower Peninsula silhouette. */
+.city-glow{inset:24% 0 0;opacity:.73;background:radial-gradient(ellipse at 60% 72%,rgba(198,139,42,.16),transparent 55%)}
+.city-glow>img{position:absolute;inset:auto 0 36px;width:100%;height:86%;object-fit:cover;object-position:center 62%;opacity:.72;filter:brightness(.58) saturate(.68) contrast(1.08);mix-blend-mode:screen;mask-image:linear-gradient(0deg,#000 0%,rgba(0,0,0,.82) 60%,transparent 100%)}
+.skyline,.waterline{display:none!important}
+.mitten-map{display:block;width:38px;height:45px;object-fit:contain;margin:0 auto 4px;filter:brightness(0) saturate(100%) invert(77%) sepia(35%) saturate(568%) hue-rotate(4deg) brightness(93%) contrast(88%)}
+.vehicle-credit{font-size:10px;color:#a9a69d;line-height:1.5;margin:15px 0 4px;max-width:480px}
+.vehicle-credit a{color:var(--gold-bright);text-decoration:underline;text-underline-offset:3px}
+.auto-visual{right:44%}
+.source-details.image-credits{grid-column:1/-1;margin:0 0 20px}
+@media(max-width:760px){
+ .city-glow{inset:43% -32% 0;min-width:700px}
+ .city-glow>img{height:88%;bottom:30px;object-position:center 55%}
+ .mitten-map{width:30px;height:36px}
+ .auto-visual{right:auto}
+ .vehicle-credit{font-size:10px}
+}

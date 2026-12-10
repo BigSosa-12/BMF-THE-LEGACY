@@ -70,3 +70,12 @@
 - git diff --check: passed.
 - The static validator does not exercise browser layout, forms, D1, authentication, authorization or administrative workflows. Visual viewport inspection is required after the updated deployment.
 - This update does not implement the missing D1/API/authentication stack. Applications, booking intake, member sign-in and founder administration remain unavailable and are disclosed as such.
+
+## Licensed skyline and map update — December 10, 2026
+
+- Replaced the abstract CSS skyline with a real Detroit River night skyline photograph by KOCHESSE80, licensed CC BY-SA 4.0. The production WebP is a resized and color-adjusted derivative; the site includes the required creator, source, license, and modification credit.
+- Replaced the incorrect Michigan outline with the Lower Peninsula silhouette icon by Pinhead Map Icons from Wikimedia Commons, CC0. The site links to the source.
+- Repositioned the title, meta description, and hero eyebrow around the entrepreneurship platform. The footer and About disclosure retain the independent-project and no-endorsement statement. Service/partnership disclosures remain clear where the relationship is only proposed.
+- Source review: DEA records describe the documented Detroit origins and legal outcomes; AP reports the 2024 residential reentry transfer and the then-projected sentence completion date; STARZ provides the series and cast information. The page does not treat television dramatizations as verified history and avoids unverified current-status claims.
+
+The project remains non-indexed with no public forms or account access. Full directory, submissions, booking, D1 persistence, sign-in and founder administration still require implementation and security review.
