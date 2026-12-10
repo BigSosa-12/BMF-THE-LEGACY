@@ -44,3 +44,4 @@
 }
 /* Keep the larger SUV pair inside its own desktop column. */
 .auto-visual{right:50%}
+@media(max-width:760px){.auto-visual{right:auto}}
